@@ -33,3 +33,5 @@ name
 
 **input_fundtype (enumeration for input_fund)**:
 name
+
+![](https://user-images.githubusercontent.com/36426490/112216289-909ad980-8bde-11eb-94d4-e095dd3a6898.png)
